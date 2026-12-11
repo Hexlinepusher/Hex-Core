@@ -2,7 +2,7 @@
   "name": "hex-core",
   "version": "0.1.0",
   "private": true,
-  "description": "A cross-platform local AI agent app template with full project scaffolding — customize prompts, workflows, variables, tools, and chat interfaces out of the box.",
+  "description": "基于 Tauri、Rust 与 React 的跨平台本地 AI Agent 应用模板，当前提供桌面应用骨架。",
   "license": "GPL-2.0-only",
   "repository": {
     "type": "git",

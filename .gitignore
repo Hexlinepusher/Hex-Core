@@ -6,6 +6,7 @@
 .docs/**
 !.docs/*/
 !.docs/**/README.md
+!.docs/**/TEMPLATE.md
 # ---- 环境变量 ---- #
 .env
 .env.*
@@ -27,6 +28,7 @@
 # ---- 模板文件 ---- #
 !**/*.default
 !**/*.default.*
+!**/TEMPLATE.md
 # ---- 自述文件 ---- #
 !**/README.md
 
