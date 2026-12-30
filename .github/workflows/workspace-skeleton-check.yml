@@ -1,7 +1,3 @@
-# @/.github/workflows/workspace-skeleton-check.yml - 防止模板骨架文件被意外删除或遗漏
-# - ../../README.md
-# - ../../CLAUDE.md
-
 name: Workspace Skeleton Check
 
 on:
@@ -47,6 +43,7 @@ jobs:
             "web/package.json"
             "web/index.html"
             "web/tsconfig.json"
+            "web/src/tsconfig.json"
             "web/vite.config.ts"
             "web/eslint.config.js"
             "web/.prettierrc.cjs"

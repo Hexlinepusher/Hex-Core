@@ -5,7 +5,7 @@ Hex-Core 的常用命令以 [../package.json](../package.json) 为准。
 ## 检查
 
 ```powershell
-npm run type:check # 运行 TypeScript 类型检查
+npm run type:check # 检查前端源码和 Vite 配置的类型
 npm run form:check # 使用 Prettier 检查 web/ 下的文件格式
 npm run lint:check # 运行 ESLint 检查
 npm run rust:check # 运行 Rust 格式检查与静态分析
@@ -22,7 +22,7 @@ npm run rust:fix # 格式化 Rust 代码并应用 Clippy 自动修复
 ## 开发
 
 ```powershell
-npm run web:dev # 启动 Vite 开发服务器
+npm run web:dev # 单独启动 Vite，供浏览器预览
 npm run app:dev # 启动 Tauri 开发环境
 ```
 

@@ -1,7 +1,3 @@
-# @/core/Cargo.toml - Rust 后端依赖与构建配置
-# - ./src/lib.rs
-# - ./tauri.conf.json
-
 [package]
 name = "hex-core-app"
 version = "0.1.0"

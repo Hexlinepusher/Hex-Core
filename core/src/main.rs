@@ -1,6 +1,3 @@
-/* @/core/src/main.rs - 桌面应用二进制入口
- * - ./lib.rs */
-
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {

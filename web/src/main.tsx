@@ -1,10 +1,5 @@
-/* @/web/src/main.tsx - React 应用入口
- * - ../index.html
- * - ./App.tsx
- * - ./index.css */
-
 import React from 'react';
-import ReactDOM from 'react-dom/client';
+import * as ReactDOM from 'react-dom/client';
 
 import App from './App';
 import './index.css';

@@ -5,7 +5,7 @@
   "identifier": "com.hex-core.default",
   "build": {
     "frontendDist": "../web/dist",
-    "devUrl": "http://localhost:5173",
+    "devUrl": "http://localhost:15174",
     "beforeDevCommand": "npm run -w web dev",
     "beforeBuildCommand": "npm run -w web build"
   },

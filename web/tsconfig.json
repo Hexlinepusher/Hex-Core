@@ -1,22 +1,17 @@
-/* @/web/tsconfig.json - 前端 TypeScript 编译配置
- * - ./vite.config.ts
- * - ./eslint.config.js */
-
 {
   "compilerOptions": {
-    "target": "ES2022", // WebView2 支持
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "target": "ES2022",
+    "lib": ["ES2022"],
     "module": "ESNext",
-    "moduleResolution": "bundler", // Vite 的解析策略
-    "jsx": "react-jsx", // React 17+ 自动 JSX 转换
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
-    "allowImportingTsExtensions": true, // noEmit 下必需
-    "isolatedModules": true, // Vite esbuild 要求
-    "verbatimModuleSyntax": true, // 强制 import type 语法
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "strict": true,
-    "exactOptionalPropertyTypes": true, // 区分 undefined 和不存在
+    "exactOptionalPropertyTypes": true,
     "noUncheckedIndexedAccess": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitOverride": true,
@@ -25,10 +20,9 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "forceConsistentCasingInFileNames": true,
-    "noEmit": true, // 由 Vite 处理编译
-    "skipLibCheck": true
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["node"]
   },
-
-  "include": ["src"],
-  "exclude": ["node_modules", "dist"]
+  "include": ["vite.config.ts"]
 }

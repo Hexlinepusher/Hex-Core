@@ -4,7 +4,7 @@ Hex-Core 是一个跨平台本地 AI Agent 应用模板，用于派生可定制�
 
 ## 快速开始
 
-- Node.js 版本满足 [package.json](package.json) 声明的 `^20.19.0 || >=22.12.0`，使用 npm 管理依赖。
+- Node.js 版本满足 [package.json](package.json) 声明的 `^20.19.0 || ^22.13.0 || >=24`，使用 npm 管理依赖。
 - Rust 版本不低于 [core/Cargo.toml](core/Cargo.toml) 声明的 `1.88.0`，并安装 Cargo。
 - 按 [Tauri 环境准备](https://v2.tauri.app/start/prerequisites/) 配置目标平台的编译工具链和系统依赖。
 
@@ -15,7 +15,7 @@ npm ci
 npm run app:dev
 ```
 
-启动成功后，桌面窗口会显示 Hex-Core 欢迎页。前端开发地址为 `http://localhost:5173`。
+启动成功后，桌面窗口会显示 Hex-Core 欢迎页。前端开发地址为 `http://localhost:15174`。
 
 ## 文档索引
 
